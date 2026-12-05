@@ -22,3 +22,5 @@ Python • PyTorch • Hugging Face (`transformers`, `datasets`, `tokenizers`, `
 git clone [https://github.com/Abdal-AI/huggingface-llm-course.git](https://github.com/Abdal-AI/huggingface-llm-course.git)
 cd huggingface-llm-course
 pip install transformers datasets tokenizers evaluate accelerate torch jupyter
+👤 Author
+Muhammad Abdal — BS Artificial Intelligence (IMSciences) | Founder at CodeWithAbdal
